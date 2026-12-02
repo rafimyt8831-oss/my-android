@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Android — a free, ad-free Android emulator for Windows</title>
+<meta name="description" content="My Android runs Android apps on your Windows PC. No ads, no tracking. Clean microphone, better camera, and a phone or tablet in one window.">
+<style>
+  :root{
+    --bg:#0e1116; --bg2:#141922; --card:#161c26; --line:#232c3a;
+    --text:#e8edf4; --dim:#9aa7b8; --accent:#19c37d; --accent2:#2f7cf6;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:radial-gradient(1200px 600px at 50% -10%, #1a2330 0%, var(--bg) 60%);
+    color:var(--text); font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{display:flex;align-items:center;gap:12px;padding:24px 0}
+  .logo{width:40px;height:40px;border-radius:11px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;
+    font-size:22px}
+  .brand{font-weight:700;font-size:18px;letter-spacing:.2px}
+  .brand small{display:block;font-weight:500;font-size:11px;letter-spacing:2px;color:var(--dim);text-transform:uppercase}
+  .hero{text-align:center;padding:48px 0 16px}
+  .hero h1{font-size:44px;line-height:1.12;margin:0 0 14px;font-weight:800;letter-spacing:-.5px}
+  .hero h1 span{background:linear-gradient(120deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{font-size:19px;color:var(--dim);max-width:620px;margin:0 auto 28px}
+  .cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(120deg,var(--accent),var(--accent2));
+    color:#06230f;font-weight:700;font-size:17px;text-decoration:none;padding:15px 30px;border-radius:13px;
+    box-shadow:0 10px 30px rgba(25,195,125,.25);transition:transform .12s ease}
+  .cta:hover{transform:translateY(-1px)}
+  .sub{margin-top:12px;color:var(--dim);font-size:13px}
+  .shot{margin:40px auto 10px;max-width:760px;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+    background:var(--bg2);box-shadow:0 20px 60px rgba(0,0,0,.4);aspect-ratio:16/10;display:grid;place-items:center;color:var(--dim)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;padding:40px 0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{margin:0 0 6px;font-size:16px}
+  .card p{margin:0;color:var(--dim);font-size:14px}
+  .ic{width:34px;height:34px;border-radius:9px;background:#0f1620;border:1px solid var(--line);
+    display:grid;place-items:center;margin-bottom:12px;font-size:18px}
+  .section-title{text-align:center;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin:12px 0 0}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:10px 0 20px}
+  .step{padding:18px}
+  .step .n{width:26px;height:26px;border-radius:50%;background:#0f1620;border:1px solid var(--line);
+    display:grid;place-items:center;font-size:13px;color:var(--accent);margin-bottom:10px}
+  .reqs{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:10px 0 50px}
+  .reqs ul{margin:8px 0 0;padding-left:18px;color:var(--dim)}
+  footer{border-top:1px solid var(--line);padding:26px 0 50px;color:var(--dim);font-size:13px;text-align:center}
+  footer a{color:var(--accent)}
+  @media(max-width:560px){.hero h1{font-size:33px}}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">🤖</div>
+      <div class="brand">My Android<small>Center</small></div>
+    </header>
+
+    <section class="hero">
+      <h1>Run Android apps on your PC.<br><span>No ads. No tracking.</span></h1>
+      <p>My Android is a free Android emulator for Windows, built around Google&rsquo;s own Android Emulator &mdash; with a cleaner microphone, a better-looking camera, and your phone or tablet in a single window.</p>
+      <!-- TODO: point this at your release once the GitHub repo exists -->
+      <a class="cta" href="https://github.com/rafimyt8831-oss/my-android/releases/latest/download/My-Android-Setup.bat">
+        &#x2193;&nbsp; Download for Windows
+      </a>
+      <div class="sub">Free &middot; Windows 10 &amp; 11 (64-bit) &middot; about 20&nbsp;MB to start</div>
+      <div class="shot">Screenshot of My Android goes here</div>
+    </section>
+
+    <p class="section-title">What makes it different</p>
+    <section class="grid">
+      <div class="card"><div class="ic">🚫</div><h3>No ads, no tracking</h3><p>Nothing to watch before you play or call. My Android itself collects and sends nothing about you.</p></div>
+      <div class="card"><div class="ic">🎙️</div><h3>Clean Mic</h3><p>Removes fan noise, hum, hiss and key clicks from your voice, live, before the phone hears it.</p></div>
+      <div class="card"><div class="ic">📷</div><h3>Camera look</h3><p>Low light, warm, bright or soft &mdash; tune your webcam for video calls in one click.</p></div>
+      <div class="card"><div class="ic">📞</div><h3>Call mode</h3><p>One switch: Clean Mic on, window on top, and the laptop won&rsquo;t fall asleep mid-call.</p></div>
+      <div class="card"><div class="ic">📦</div><h3>Install by dragging</h3><p>Drop an APK or an XAPK from APKPure straight onto the window. Real Google Play is built in too.</p></div>
+      <div class="card"><div class="ic">🔋</div><h3>Eco mode</h3><p>A phone you&rsquo;re not using steps back so the rest of your laptop stays fast.</p></div>
+    </section>
+
+    <p class="section-title">Up and running in three steps</p>
+    <section class="steps">
+      <div class="card step"><div class="n">1</div><h3>Download &amp; run</h3><p>Download the setup file and double-click it. It sets everything up for you.</p></div>
+      <div class="card step"><div class="n">2</div><h3>Open a phone</h3><p>Click Start. Your Android phone or tablet opens right inside the window.</p></div>
+      <div class="card step"><div class="n">3</div><h3>Install your apps</h3><p>Use the built-in Play Store, or drag an APK onto the window.</p></div>
+    </section>
+
+    <div class="reqs">
+      <strong>What you need</strong>
+      <ul>
+        <li>Windows 10 or 11, 64-bit</li>
+        <li>About 8 GB of free space and 8 GB of memory (16 GB is smoother)</li>
+        <li>Virtualization turned on in the BIOS (most laptops have it on already)</li>
+      </ul>
+    </div>
+
+    <footer>
+      Built around the Android Emulator. Not affiliated with or endorsed by Google.
+      Android is a trademark of Google LLC.
+    </footer>
+  </div>
+</body>
+</html>
